@@ -19,7 +19,7 @@ public class LoginTest extends DemoWorkShopBaseClass {
             homePage = new HomePage(getDriver());
             loginPage = homePage.navigateToLoginPage();
             loginPage.login("naruto123@gmail.com", "Naruto@123");
-            System.out.println("Login Successful for user:"+invocationCount);
+            System.out.println("MethodName: " + method.getName() + " - Login Successful for user:" + invocationCount);
             homePage.logOut();
         } catch (InterruptedException e) {
             throw new RuntimeException("Interrupted while logging in"+e.getMessage());
@@ -33,7 +33,7 @@ public class LoginTest extends DemoWorkShopBaseClass {
             homePage = new HomePage(getDriver());
             loginPage = homePage.navigateToLoginPage();
             loginPage.login("naruto123@gmail.com", "Naruto@123");
-            System.out.println("Login Successful for user:"+invocationCount);
+            System.out.println("MethodName: " + method.getName() + " - Login Successful for user:" + invocationCount);
             homePage.logOut();
         } catch (InterruptedException e) {
             throw new RuntimeException("Interrupted while logging in"+e.getMessage());
